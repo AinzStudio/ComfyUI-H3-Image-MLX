@@ -1,0 +1,6 @@
+{
+  "python": "~/h3-image/.venv/bin/python",
+  "model": "~/h3-image/models/MiniMax-H3-Image",
+  "encoder": "~/h3-image/models/MiniMax-H3/FL2VA/text_encoder",
+  "cache": "~/h3-image/cache"
+}

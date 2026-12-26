@@ -1,0 +1,19 @@
+ComfyUI-H3-Image-MLX
+Copyright 2026 AinzStudio contributors.
+
+Independent adapter code. It invokes separately installed components, not
+redistributed copies.
+
+- ComfyUI (Comfy Org): GPL-3.0; https://github.com/Comfy-Org/ComfyUI
+- MiniMax-H3-Image-mlx runtime (Devin Lai and upstream contributors):
+  Apache-2.0; https://huggingface.co/devin-lai/MiniMax-H3-Image-mlx
+  Upstream NOTICE and attribution are available with the runtime.
+- MiniMax-H3-Image checkpoint and separate MiniMax H3 text encoder:
+  respective MiniMax community licenses, NOT this adapter's code license.
+  https://huggingface.co/MiniMaxAI/MiniMax-H3-Image/blob/main/LICENSE
+  https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE
+- Optional H3 Metal video integration uses the separate MacH3 node if present;
+  neither that node nor its runtime is bundled.
+  https://github.com/Bambushu/ComfyUI-MacH3-Metal
+
+No affiliation with or endorsement by these projects is implied.
