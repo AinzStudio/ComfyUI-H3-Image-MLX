@@ -1,0 +1,301 @@
+{
+  "id": "8927b8b7-8883-5ffc-b975-f544e258a24e",
+  "revision": 0,
+  "last_node_id": 4,
+  "last_link_id": 3,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "H3ImageMLX",
+      "pos": [
+        435,
+        190
+      ],
+      "size": [
+        455,
+        425
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "H3ImageMLX"
+      },
+      "inputs": [
+        {
+          "name": "references",
+          "type": "COMFY_AUTOGROW_V3",
+          "link": null
+        },
+        {
+          "name": "references.image_1",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 2
+        },
+        {
+          "name": "references.image_2",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 3
+        },
+        {
+          "name": "references.image_3",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            1
+          ]
+        }
+      ],
+      "title": "H3 Image MLX",
+      "widgets_values": [
+        "Combine the yellow circle in <Picture 1> and the blue square in <Picture 2> in a clean geometric composition. Keep their original shapes and colors on a light gray background.",
+        1024,
+        1024,
+        733,
+        "fixed",
+        false
+      ],
+      "widgets_values_named": {
+        "prompt": "Combine the yellow circle in <Picture 1> and the blue square in <Picture 2> in a clean geometric composition. Keep their original shapes and colors on a light gray background.",
+        "width": 1024,
+        "height": 1024,
+        "seed": 733,
+        "control_after_generate": "fixed",
+        "keep_resident": false
+      }
+    },
+    {
+      "id": 2,
+      "type": "SaveImage",
+      "pos": [
+        985,
+        160
+      ],
+      "size": [
+        465,
+        490
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "properties": {},
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": null
+        }
+      ],
+      "title": "Save Image",
+      "widgets_values": [
+        "H3-Image-MLX/03-two-image-edit"
+      ],
+      "widgets_values_named": {
+        "filename_prefix": "H3-Image-MLX/03-two-image-edit"
+      }
+    },
+    {
+      "id": 3,
+      "type": "LoadImage",
+      "pos": [
+        45,
+        65
+      ],
+      "size": [
+        295,
+        320
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "inputs": [
+        {
+          "label": "Reference 1",
+          "name": "image",
+          "type": "COMBO",
+          "widget": {
+            "name": "image"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            2
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        }
+      ],
+      "title": "Reference 1",
+      "widgets_values": [
+        "h3-demo-circle.png",
+        "image"
+      ],
+      "widgets_values_named": {
+        "image": "h3-demo-circle.png",
+        "upload": "image"
+      }
+    },
+    {
+      "id": 4,
+      "type": "LoadImage",
+      "pos": [
+        45,
+        450
+      ],
+      "size": [
+        295,
+        320
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "inputs": [
+        {
+          "label": "Reference 2",
+          "name": "image",
+          "type": "COMBO",
+          "widget": {
+            "name": "image"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            3
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        }
+      ],
+      "title": "Reference 2",
+      "widgets_values": [
+        "h3-demo-square.png",
+        "image"
+      ],
+      "widgets_values_named": {
+        "image": "h3-demo-square.png",
+        "upload": "image"
+      }
+    }
+  ],
+  "links": [
+    [
+      1,
+      1,
+      0,
+      2,
+      0,
+      "IMAGE"
+    ],
+    [
+      2,
+      3,
+      0,
+      1,
+      1,
+      "IMAGE"
+    ],
+    [
+      3,
+      4,
+      0,
+      1,
+      2,
+      "IMAGE"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.85,
+      "offset": [
+        80,
+        110
+      ]
+    },
+    "linearMode": true,
+    "linearData": {
+      "inputs": [
+        [
+          "8927b8b7-8883-5ffc-b975-f544e258a24e:3:image",
+          "image",
+          {
+            "height": 80
+          }
+        ],
+        [
+          "8927b8b7-8883-5ffc-b975-f544e258a24e:4:image",
+          "image",
+          {
+            "height": 80
+          }
+        ],
+        [
+          "8927b8b7-8883-5ffc-b975-f544e258a24e:1:prompt",
+          "prompt",
+          {
+            "height": 125
+          }
+        ],
+        [
+          "8927b8b7-8883-5ffc-b975-f544e258a24e:1:width",
+          "width"
+        ],
+        [
+          "8927b8b7-8883-5ffc-b975-f544e258a24e:1:height",
+          "height"
+        ],
+        [
+          "8927b8b7-8883-5ffc-b975-f544e258a24e:1:seed",
+          "seed"
+        ],
+        [
+          "8927b8b7-8883-5ffc-b975-f544e258a24e:1:keep_resident",
+          "keep_resident"
+        ]
+      ],
+      "outputs": [
+        "2"
+      ]
+    }
+  },
+  "version": 0.4
+}

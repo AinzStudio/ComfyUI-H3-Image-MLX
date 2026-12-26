@@ -1,0 +1,112 @@
+{
+  "id": "0a16865b-a6eb-5dbf-9e67-c69769604b27",
+  "revision": 0,
+  "last_node_id": 2,
+  "last_link_id": 1,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "H3ImageMLXManage",
+      "pos": [
+        100,
+        200
+      ],
+      "size": [
+        320,
+        110
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "H3ImageMLXManage"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "状态",
+          "type": "STRING",
+          "links": [
+            1
+          ]
+        }
+      ],
+      "widgets_values": [
+        "查看状态"
+      ],
+      "widgets_values_named": {
+        "action": "查看状态"
+      },
+      "title": "H3 Image MLX - Model Manager"
+    },
+    {
+      "id": 2,
+      "type": "PreviewAny",
+      "pos": [
+        510,
+        200
+      ],
+      "size": [
+        440,
+        185
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "PreviewAny"
+      },
+      "inputs": [
+        {
+          "name": "source",
+          "type": "*",
+          "link": 1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "title": "Model Status",
+      "widgets_values": [],
+      "widgets_values_named": {}
+    }
+  ],
+  "links": [
+    [
+      1,
+      1,
+      0,
+      2,
+      0,
+      "STRING"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 1,
+      "offset": [
+        180,
+        165
+      ]
+    },
+    "linearMode": false,
+    "linearData": {
+      "inputs": [
+        [
+          "0a16865b-a6eb-5dbf-9e67-c69769604b27:1:action",
+          "action"
+        ]
+      ],
+      "outputs": [
+        "2"
+      ]
+    }
+  },
+  "version": 0.4
+}
